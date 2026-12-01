@@ -6,11 +6,9 @@ If you're curious, [here is my personnal space](https://www.romprr.fr).
 
 ---
 
-**My next objectives :**
-- Learn rust
-- Build data intensive tools
-- Sleep (optional)
-- Run a semi marathon
+**My next (main) goals :**
+- Push the research on SRSeg further as personal research + rewrite technical report
+- Delve into generative AI & Robotics (VLM, VLA, ...)
 
 ---
 
